@@ -14,6 +14,9 @@ class MyApp extends StatelessWidget {
       title: "My custom title bar",
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
       home: HomeScreen(),
+
+
+      
     );
   }
 }
